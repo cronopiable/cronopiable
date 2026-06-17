@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on: A project on the psychological underpinnings of political behavior of Latinos in the USA.
 - 🌱 I’m currently learning: R.
-- 👯 I’m looking to collaborate on: A project on the political psychology of the Mexican electorate.
+- 👯 I’m looking to collaborate on: A project on political psychology, political identity and politicla participation.
 - 💬 Ask me about: Emotions in politics.
 - 📫 How to reach me: [hi@carlosarivera.com](mailto:hi@carlosarivera.com)
 
