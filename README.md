@@ -12,7 +12,7 @@ Feel free to reach out if you're interested in collaborating, have questions abo
 <!--### Get in Touch
 
 - 🔭 I’m currently working on: A project on the psychological underpinnings of political behavior of Latinos in the USA.
-- 🌱 I’m currently learning: R.
+- 🌱 I’m currently learning: R, and Python.
 - 👯 I’m looking to collaborate on: A project on the political psychology of the Mexican electorate.
 - 💬 Ask me about: Emotions in politics.
 - 📫 How to reach me: [hi@carlosarivera.com](mailto:hi@carlosarivera.com)
